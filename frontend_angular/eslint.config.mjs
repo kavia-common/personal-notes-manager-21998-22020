@@ -27,6 +27,10 @@ export default [
         expect: "readonly",
         // Browser globals
         HTMLElement: "readonly",
+        window: "readonly",
+        localStorage: "readonly",
+        confirm: "readonly",
+        document: "readonly",
         // Node.js globals
         process: "readonly",
         console: "readonly"

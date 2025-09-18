@@ -1,0 +1,24 @@
+<div class="bar-content">
+  <div class="logo-title">
+    <span class="app-icon">&#128221;</span>
+    <span class="app-title">Notes</span>
+  </div>
+  <div class="actions">
+    <button class="add-btn" (click)="onAddNote()" title="Add Note">
+      <span class="material-symbols-outlined">add</span>
+      <span class="add-label">Add</span>
+    </button>
+    <div class="search-box">
+      <input
+        type="text"
+        [(ngModel)]="query"
+        (keyup.enter)="onSearch()"
+        placeholder="Search notes..."
+        aria-label="Search notes"
+      />
+      <button class="search-btn" (click)="onSearch()" title="Search">
+        <span class="material-symbols-outlined">search</span>
+      </button>
+    </div>
+  </div>
+</div>

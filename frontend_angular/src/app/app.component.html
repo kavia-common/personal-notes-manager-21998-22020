@@ -1,3 +1,20 @@
-<div class="container">
-  <h1>{{ title }}</h1>
+<div class="app-shell">
+  <!-- Sidebar navigation for folders/tags -->
+  <aside class="sidebar">
+    <app-sidebar></app-sidebar>
+  </aside>
+  <!-- Main app content area: Top bar & Main panel -->
+  <main class="main-content">
+    <header class="topbar">
+      <app-topbar></app-topbar>
+    </header>
+    <section class="note-main-panel">
+      <div class="note-list-panel">
+        <app-notes-list></app-notes-list>
+      </div>
+      <div class="note-editor-panel">
+        <app-note-editor></app-note-editor>
+      </div>
+    </section>
+  </main>
 </div>

@@ -1,0 +1,14 @@
+<nav class="side-nav">
+  <ul>
+    <li *ngFor="let label of navLabels"
+        [class.active]="label.active"
+        tabindex="0"
+        (click)="setActive(label)"
+        (keydown.enter)="setActive(label)">
+      <span class="icon" *ngIf="label.type === 'all'">&#128196;</span>
+      <span class="icon" *ngIf="label.type === 'folder'">&#128193;</span>
+      <span class="icon" *ngIf="label.type === 'tag'">&#128278;</span>
+      <span class="label">{{label.name}}</span>
+    </li>
+  </ul>
+</nav>

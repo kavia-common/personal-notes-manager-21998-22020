@@ -1,0 +1,46 @@
+<div class="editor-wrap" *ngIf="note; else emptyState">
+  <form [formGroup]="form" class="editor-form" (ngSubmit)="save()" autocomplete="off">
+    <div class="form-header">
+      <input
+        class="note-title-in"
+        type="text"
+        formControlName="title"
+        [readonly]="!editing"
+        placeholder="Title"
+        aria-label="Note Title"
+      />
+      <div class="toolbar">
+        <button type="button" class="edit-btn"
+          *ngIf="!editing"
+          (click)="startEdit()" title="Edit note">
+          <span class="material-symbols-outlined">edit</span>
+        </button>
+        <button type="submit" class="save-btn" *ngIf="editing" title="Save changes">
+          <span class="material-symbols-outlined">save</span>
+        </button>
+        <button type="button" class="cancel-btn" *ngIf="editing"
+          (click)="cancelEdit()" title="Cancel">
+          <span class="material-symbols-outlined">cancel</span>
+        </button>
+        <button type="button" class="delete-btn"
+          (click)="delete()" *ngIf="!editing"
+          title="Delete note">
+          <span class="material-symbols-outlined" style="color: var(--color-error);">delete</span>
+        </button>
+      </div>
+    </div>
+    <textarea
+      class="note-body"
+      formControlName="body"
+      [readonly]="!editing"
+      placeholder="Write your note here..."
+      rows="16"
+      aria-label="Note Content"
+    ></textarea>
+  </form>
+</div>
+<ng-template #emptyState>
+  <div class="editor-empty">
+    <p>No note selected. Select or create a new note!</p>
+  </div>
+</ng-template>

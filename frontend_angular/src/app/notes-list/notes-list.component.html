@@ -1,0 +1,17 @@
+<div class="list-wrap">
+  <div
+    *ngFor="let note of notes"
+    class="note-item"
+    [class.active]="note.id === selectedId"
+    tabindex="0"
+    (click)="selectNote(note)"
+    (keydown.enter)="selectNote(note)"
+  >
+    <div class="note-title">
+      <span class="emoji">&#9998;</span>
+      <span>{{note.title || 'Untitled note'}}</span>
+    </div>
+    <div class="note-summary">{{note.body | slice:0:42}}{{note.body.length > 42 ? '…' : ''}}</div>
+    <div class="meta">{{note.updated | date:'short'}}</div>
+  </div>
+</div>

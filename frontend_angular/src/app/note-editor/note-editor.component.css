@@ -1,0 +1,78 @@
+.editor-wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+.editor-form {
+  width: 100%;
+  padding: 28px 24px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 24px 0 rgba(16,24,40,.05);
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.form-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.note-title-in {
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  border: none;
+  background: transparent;
+  outline: none;
+  flex: 1;
+}
+.toolbar {
+  display: flex;
+  gap: 6px;
+}
+.toolbar button {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font-size: 1.45em;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: color .12s;
+}
+.toolbar button:hover, .toolbar button:focus {
+  color: var(--color-secondary);
+}
+.save-btn {
+  color: var(--color-secondary);
+}
+.cancel-btn {
+  color: gray;
+}
+.delete-btn {
+  color: var(--color-error);
+}
+.note-body {
+  width: 100%;
+  min-height: 200px;
+  border-radius: var(--radius);
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  font-size: 1.1rem;
+  color: var(--text-main);
+  background: #f8fafc;
+  outline: none;
+  resize: vertical;
+  margin-top: 6px;
+}
+.note-body:read-only {
+  background: #f9fafb;
+}
+.editor-empty {
+  padding: 40px 24px;
+  color: #888;
+  font-size: 1.1em;
+}

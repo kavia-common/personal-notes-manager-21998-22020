@@ -1,0 +1,35 @@
+.side-nav {
+  padding: 32px 0;
+  width: 100%;
+  color: var(--text-main);
+  background: var(--surface);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.side-nav ul {
+  list-style-type: none;
+}
+.side-nav li {
+  padding: 10px 26px;
+  cursor: pointer;
+  border-radius: var(--radius);
+  margin-bottom: 6px;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  transition: background .18s;
+}
+.side-nav li.active,
+.side-nav li:hover,
+.side-nav li:focus {
+  background: linear-gradient(90deg, #fff 65%, #f9fafb 100%);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.side-nav .icon {
+  font-size: 1.2em;
+  margin-right: 12px;
+  opacity: 0.8;
+}
